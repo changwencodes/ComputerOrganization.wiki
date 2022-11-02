@@ -1,4 +1,4 @@
-**Computer Organization & Architecture Contents **
+## Computer Organization & Architecture Contents 
 
 Chapter 1: Overview
 
